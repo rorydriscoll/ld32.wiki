@@ -3,7 +3,7 @@
 
 * [Andre Antonio's Game Assets Page](https://game-assets.zeef.com/andre.antonio.schmitz)
 * [Pixexix Pro 50% off for LD32](http://itch.io/s/1554/ludum-dare-32-pixexix-discount)
- ----
+
 ### LD31 - Entire Game on One Screen
   * [Jam](http://ludumdare.com/compo/ludum-dare-31/?action=top)
   * [Compo](http://ludumdare.com/compo/ludum-dare-31/?action=top&cat=Overall%28Jam%29)
