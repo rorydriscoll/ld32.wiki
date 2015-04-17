@@ -8,7 +8,7 @@
 * [140 game - Looks awesome!](http://game140.com/)
 * [Crypt of the necrodancer](https://www.youtube.com/watch?v=spXkrnbehH4)
 * [Cytus rhythm touch mobile](https://www.youtube.com/watch?v=_I56OX4-5ZA)
-----
+
 # Classic Game mechanics
 * [Robotron 2048](https://www.youtube.com/watch?v=T9kXKzYorFo)
 * [Gyrus](https://www.youtube.com/watch?v=hF2m7EW9_lM)
