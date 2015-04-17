@@ -45,8 +45,11 @@
 * Game representing trial discovery?
 
 ## Edge of the world
-* A game that takes place in orbit over a large earth like sphere...Flying shooter
+* A game that takes place in orbit over a large earth like sphere...Flying shooter, rescue type game
+ 
 * Endless-runner type game where you're trying to avoid falling off the edge of the world (in a discworld-like place) and being hit by obstacles
+
+ * Inspired by the movie "Gravity" repair satellites in zero G's, or maybe rescue your co-worker that got their life line cut off and is floating off in to space. (This might work for abandoned theme too)
 
 ## Four Elements
 * Earth, wind, fire, and rain?
