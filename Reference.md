@@ -1,5 +1,6 @@
 # Game References
 * [Sound Shapes](https://www.youtube.com/watch?v=mwZtt4Q9CxY)
+* [Sound Shapes pt 2](https://www.youtube.com/watch?v=5xQi_FP4EUY)
 * [Rhythm Doctor - Playable in browser](http://www.kongregate.com/games/fizzd/rhythm-doctor-demo)
 * [Audio Surf](https://www.youtube.com/watch?v=drMErKN9gTo)
 * [Beat Hazard](https://www.youtube.com/watch?v=5XNucVQ1D78)
