@@ -11,6 +11,7 @@
 * [Cytus rhythm touch mobile](https://www.youtube.com/watch?v=_I56OX4-5ZA)
 
 # Classic Game mechanics
+* [Agent USA Virus it spreads type game](https://www.youtube.com/watch?v=xU46P3EDyvs)
 * [Robotron 2048](https://www.youtube.com/watch?v=T9kXKzYorFo)
 * [Gyrus](https://www.youtube.com/watch?v=hF2m7EW9_lM)
 * [Joust](https://www.youtube.com/watch?v=2Ga2Dtkg92I)
