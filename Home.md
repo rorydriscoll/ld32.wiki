@@ -4,6 +4,7 @@
 * [Andre Antonio's Game Assets Page](https://game-assets.zeef.com/andre.antonio.schmitz)
 * [Pixexix Pro 50% off for LD32](http://itch.io/s/1554/ludum-dare-32-pixexix-discount)
 * [Pixar Texture Library](https://community.renderman.pixar.com/article/114/library-pixar-one-twenty-eight.html)
+* [More Tools here](http://onlinegamedev.tumblr.com/)
 
 ### LD31 - Entire Game on One Screen
   * [Jam](http://ludumdare.com/compo/ludum-dare-31/?action=top)
