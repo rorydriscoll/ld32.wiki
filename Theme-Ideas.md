@@ -21,7 +21,7 @@
 * Using love to stop a war (Romeo and Juliet without the tragedy)
 
 ## Companion
-* Warrior has son companion and must take him up to top of a mountain, and teach him to hunt and other manly stuff along the way.
+
 * Game about dogs fetching stuff for their owners
 * Homage to the portal companion cube
 
