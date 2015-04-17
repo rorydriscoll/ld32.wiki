@@ -7,7 +7,7 @@
 * [Sound Dodger - Playable in browser, nice!](http://games.adultswim.com/soundodger-puzzle-online-game.html)
 * [140 game - Looks awesome!](http://game140.com/)
 * [Crypt of the necrodancer](https://www.youtube.com/watch?v=spXkrnbehH4)
-* [Cytus - rhythm, touch mobile](https://www.youtube.com/watch?v=_I56OX4-5ZA)
+* [Cytus rhythm touch mobile](https://www.youtube.com/watch?v=_I56OX4-5ZA)
 ----
 # Classic Game mechanics
 * [Robotron 2048](https://www.youtube.com/watch?v=T9kXKzYorFo)
